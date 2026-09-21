@@ -1,21 +1,24 @@
 # Gustavo da Fonseca Roza
 
-**Desenvolvedor Backend Java | Estudante de Ciência da Computação**
+**Desenvolvedor Full Stack Júnior | Estudante de Ciência da Computação**
 
-Sou estudante de Ciência da Computação em Chapecó e bolsista na DS (Diretoria de sistemas) da UFFS. Tenho foco principal no desenvolvimento de sistemas utilizando Java e Spring Boot, buscando sempre criar soluções eficientes e bem estruturadas.
+Sou estudante de Ciência da Computação na UFFS (Chapecó - SC) e atuo como Desenvolvedor Full Stack Júnior na Zucchi. Tenho experiência no desenvolvimento corporativo, com pensamento analítico voltado para a criação de soluções, resolução de problemas e garantia de qualidade de código.
 
-### 💻 Tecnologias
-* **Foco Principal:** Java, Spring Boot
-* **Outros Conhecimentos:** Python (FastAPI), JavaScript (Vue.js, React)
-* **Ambiente de Trabalho:** Linux (Zorin OS e Ubuntu), Docker
+### 💻 Tecnologias e Ferramentas
+* **Linguagens e Frameworks:** TypeScript, Node.js, Java (Spring Boot), Python (FastAPI), Vue.js, React.js, C, C++
+* **Arquitetura e Dados:** PostgreSQL, Supabase, MinIO, Mosquitto (MQTT)
+* **Ambiente e Infraestrutura:** Linux (Zorin OS e Ubuntu), Windows, Docker, Git, VPS (Hostinger)
+* **Produtividade Dev:** Claude Code
 
-### 🚀 Projeto em Destaque
-* **[Restaurante Universitário UFFS](https://forja.uffs.edu.br/DS/restaurante/src/branch/devBranch):** Projeto desenvolvido para gestão de turnos dos RUs nos campi da UFFS, com foco em lógica de backend e organização de dados.
+### 🚀 Experiência e Projetos
+* **ConselhoPRO by Zucchi:** SaaS que aplica a metodologia de consultoria Zucchi. Atuação direta no desenvolvimento de novas features, resolução de bugs e code reviews. 
+  * *Stack:* TypeScript, Node.js, Supabase, PostgreSQL, Docker e deploy em VPS Hostinger, utilizando Claude Code para otimização do fluxo de trabalho.
+* **[Restaurante Universitário UFFS](https://forja.uffs.edu.br/DS/restaurante/src/branch/devBranch):** Sistema de gestão de turnos dos RUs. Projeto com forte modelagem de dados e lógica de backend (Java), desenvolvido durante meu período como bolsista na Diretoria de Sistemas (DS) da UFFS.
 
 ### 🚁 Hobbies e Interesses
-* **Drones:** Piloto amador de DJI Mini 3, com interesse em fotografia e filmagem aérea.
-* **Jogos:** Acompanho e analiso o mercado de itens (skins) de CS2.
-* **Cultura:** Fã das obras de J.R.R. Tolkien e torcedor do SC Internacional.
+* **Drones e Fotografia:** Operador de DJI Mini 3, explorando voos e captura de imagens aéreas.
+* **Gaming e Mercado:** Acompanho ativamente o cenário competitivo de CS2 e tendências do mercado de skins.
+* **Cultura e Esporte:** Entusiasta das obras de J.R.R. Tolkien e torcedor do SC Internacional.
 
 ### 📫 Contato
 * [LinkedIn](https://www.linkedin.com/in/gustavofonsecaroza)
