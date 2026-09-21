@@ -13,7 +13,7 @@ Sou estudante de Ciência da Computação na UFFS (Chapecó - SC) e atuo como De
 ### 🚀 Experiência e Projetos
 * **ConselhoPRO by Zucchi:** SaaS que aplica a metodologia de consultoria Zucchi. Atuação direta no desenvolvimento de novas features, resolução de bugs e code reviews. 
   * *Stack:* TypeScript, Node.js, Supabase, PostgreSQL, Docker e deploy em VPS Hostinger, utilizando Claude Code para otimização do fluxo de trabalho.
-* **[Restaurante Universitário UFFS](https://forja.uffs.edu.br/DS/restaurante/src/branch/devBranch):** Sistema de gestão de turnos dos RUs. Projeto com forte modelagem de dados e lógica de backend (Java), desenvolvido durante meu período como bolsista na Diretoria de Sistemas (DS) da UFFS.
+* **[Restaurante Universitário UFFS](https://forja.uffs.edu.br/DS/restaurante/src/branch/main):** Sistema de gestão de turnos dos RUs. Projeto com forte modelagem de dados e lógica de backend (Java), desenvolvido durante meu período como bolsista na Diretoria de Sistemas (DS) da UFFS.
 
 ### 🚁 Hobbies e Interesses
 * **Drones e Fotografia:** Operador de DJI Mini 3, explorando voos e captura de imagens aéreas.
