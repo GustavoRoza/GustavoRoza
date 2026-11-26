@@ -1,6 +1,6 @@
 # Gustavo da Fonseca Roza
 
-**Desenvolvedor Full Stack na Zucchi | Ciência da Computação na UFFS**
+**Desenvolvedor Full Stack na Zucchi | Estudante de Ciência da Computação na UFFS**
 
 Sou desenvolvedor full stack: trabalho tanto na parte visual dos sistemas quanto no servidor e no banco de dados. Tenho mais de 2 anos de experiência em sistemas que estão no ar e são usados no dia a dia.
 
