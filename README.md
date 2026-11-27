@@ -23,7 +23,7 @@ Antes, fui bolsista por quase 2 anos na Diretoria de Sistemas da UFFS, no sistem
 * Migrei o Hub para um novo servidor, com publicação automática a cada atualização do código.
 * Corrigi e ampliei os recursos de IA da plataforma, como o assistente e a transcrição de áudio das reuniões, que hoje funcionam com modelos do Google, da Anthropic e da DeepSeek.
 
-**UFFS · Sistema dos Restaurantes universitários** · bolsista por quase 2 anos
+**UFFS · Sistema dos Restaurantes universitários:** Bolsista por quase 2 anos
 * O sistema registra a entrada no restaurante, desconta a refeição do saldo do usuário e permite recargas de crédito. Pode ser instalado como um app e continua funcionando sem internet. Entrou no ar em um piloto no campus Passo Fundo.
 * Atuei principalmente no servidor, em Java: criei o registro das entradas e das movimentações de saldo para ajudar a identificar fraudes, implementei os estornos (devoluções e correções de valores) e trabalhei no envio de atualizações em tempo real para o app.
 
